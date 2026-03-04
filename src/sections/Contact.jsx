@@ -33,8 +33,8 @@ const contactInfo = [
 
 export const Contact = () => {
   const [formData, setFormData] = useState({
-    name: "Joseph Betty",
-    email: "josephhibetty@gmail.com",
+    name: "",
+    email: "",
     message: "",
   });
   const [isLoading, setIsLoading] = useState(false);

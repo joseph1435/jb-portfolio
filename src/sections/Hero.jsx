@@ -85,12 +85,16 @@ export const Hero = () => {
 
             {/* CTAs */}
             <div className="flex flex-wrap gap-4 animate-fade-in animation-delay-300">
-              <Button size="lg">
-                Contact Me <ArrowRight className="w-5 h-5" />
+              <Button size="lg" asChild>
+                <a href="#contact">
+                  Contact Me <ArrowRight className="w-5 h-5" />
+                </a>
               </Button>
               <AnimatedBorderButton>
-                <Download className="w-5 h-5" />
-                Download CV
+                <a href="/resume.pdf" download>
+                  <Download className="w-5 h-5" />
+                  Download CV
+                </a>
               </AnimatedBorderButton>
             </div>
 
@@ -98,14 +102,16 @@ export const Hero = () => {
             <div className="flex items-center gap-4 animate-fade-in animation-delay-400">
               <span className="text-sm text-muted-foreground">Follow me: </span>
               {[
-                { icon: Github, href: "#" },
-                { icon: Linkedin, href: "#" },
-                { icon: Twitter, href: "#" },
+                { icon: Github, href: "https://github.com/joseph1435/" },
+                { icon: Linkedin, href: "www.linkedin.com/in/joseph-betty-350a72246" },
+                { icon: Twitter, href: "https://x.com/this_isjoee" },
               ].map((social, idx) => (
                 <a
                   key={idx}
                   href={social.href}
                   className="p-2 rounded-full glass hover:bg-primary/10 hover:text-primary transition-all duration-300"
+                  target="_blank"
+                  rel="noopener noreferrer"
                 >
                   {<social.icon className="w-5 h-5" />}
                 </a>
